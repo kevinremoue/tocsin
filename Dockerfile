@@ -1,6 +1,6 @@
 # Build stage. SQLX_OFFLINE makes sqlx check queries against the committed .sqlx/
 # metadata instead of a live database (refresh it with `mise run db:prepare`).
-FROM rust:1.99.1-slim-trixie AS build
+FROM rust:1.100.1-slim-trixie AS build
 WORKDIR /src
 ENV SQLX_OFFLINE=true
 COPY . .
